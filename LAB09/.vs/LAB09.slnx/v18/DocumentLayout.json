@@ -1,0 +1,257 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Anjeli\\source\\repos\\LAB09\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{49F32938-BE5C-42B2-A141-D3B7600FE298}|LAB09\\LAB09.csproj|c:\\users\\anjeli\\source\\repos\\lab09\\lab09\\controllers\\enrollmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49F32938-BE5C-42B2-A141-D3B7600FE298}|LAB09\\LAB09.csproj|solutionrelative:lab09\\controllers\\enrollmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49F32938-BE5C-42B2-A141-D3B7600FE298}|LAB09\\LAB09.csproj|c:\\users\\anjeli\\source\\repos\\lab09\\lab09\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49F32938-BE5C-42B2-A141-D3B7600FE298}|LAB09\\LAB09.csproj|solutionrelative:lab09\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49F32938-BE5C-42B2-A141-D3B7600FE298}|LAB09\\LAB09.csproj|c:\\users\\anjeli\\source\\repos\\lab09\\lab09\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49F32938-BE5C-42B2-A141-D3B7600FE298}|LAB09\\LAB09.csproj|solutionrelative:lab09\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49F32938-BE5C-42B2-A141-D3B7600FE298}|LAB09\\LAB09.csproj|c:\\users\\anjeli\\source\\repos\\lab09\\lab09\\models\\universitymodel.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{49F32938-BE5C-42B2-A141-D3B7600FE298}|LAB09\\LAB09.csproj|solutionrelative:lab09\\models\\universitymodel.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49F32938-BE5C-42B2-A141-D3B7600FE298}|LAB09\\LAB09.csproj|c:\\users\\anjeli\\source\\repos\\lab09\\lab09\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49F32938-BE5C-42B2-A141-D3B7600FE298}|LAB09\\LAB09.csproj|solutionrelative:lab09\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49F32938-BE5C-42B2-A141-D3B7600FE298}|LAB09\\LAB09.csproj|c:\\users\\anjeli\\source\\repos\\lab09\\lab09\\models\\universitymodel.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49F32938-BE5C-42B2-A141-D3B7600FE298}|LAB09\\LAB09.csproj|solutionrelative:lab09\\models\\universitymodel.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49F32938-BE5C-42B2-A141-D3B7600FE298}|LAB09\\LAB09.csproj|c:\\users\\anjeli\\source\\repos\\lab09\\lab09\\models\\universitymodel.context.tt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{49F32938-BE5C-42B2-A141-D3B7600FE298}|LAB09\\LAB09.csproj|solutionrelative:lab09\\models\\universitymodel.context.tt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49F32938-BE5C-42B2-A141-D3B7600FE298}|LAB09\\LAB09.csproj|c:\\users\\anjeli\\source\\repos\\lab09\\lab09\\models\\universitymodel.edmx.diagram||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{49F32938-BE5C-42B2-A141-D3B7600FE298}|LAB09\\LAB09.csproj|solutionrelative:lab09\\models\\universitymodel.edmx.diagram||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49F32938-BE5C-42B2-A141-D3B7600FE298}|LAB09\\LAB09.csproj|c:\\users\\anjeli\\source\\repos\\lab09\\lab09\\models\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49F32938-BE5C-42B2-A141-D3B7600FE298}|LAB09\\LAB09.csproj|solutionrelative:lab09\\models\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49F32938-BE5C-42B2-A141-D3B7600FE298}|LAB09\\LAB09.csproj|c:\\users\\anjeli\\source\\repos\\lab09\\lab09\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49F32938-BE5C-42B2-A141-D3B7600FE298}|LAB09\\LAB09.csproj|solutionrelative:lab09\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49F32938-BE5C-42B2-A141-D3B7600FE298}|LAB09\\LAB09.csproj|c:\\users\\anjeli\\source\\repos\\lab09\\lab09\\views\\students\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{49F32938-BE5C-42B2-A141-D3B7600FE298}|LAB09\\LAB09.csproj|solutionrelative:lab09\\views\\students\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49F32938-BE5C-42B2-A141-D3B7600FE298}|LAB09\\LAB09.csproj|c:\\users\\anjeli\\source\\repos\\lab09\\lab09\\views\\students\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{49F32938-BE5C-42B2-A141-D3B7600FE298}|LAB09\\LAB09.csproj|solutionrelative:lab09\\views\\students\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49F32938-BE5C-42B2-A141-D3B7600FE298}|LAB09\\LAB09.csproj|c:\\users\\anjeli\\source\\repos\\lab09\\lab09\\views\\students\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{49F32938-BE5C-42B2-A141-D3B7600FE298}|LAB09\\LAB09.csproj|solutionrelative:lab09\\views\\students\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49F32938-BE5C-42B2-A141-D3B7600FE298}|LAB09\\LAB09.csproj|c:\\users\\anjeli\\source\\repos\\lab09\\lab09\\views\\students\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{49F32938-BE5C-42B2-A141-D3B7600FE298}|LAB09\\LAB09.csproj|solutionrelative:lab09\\views\\students\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EnrollmentsController.cs",
+              "DocumentMoniker": "C:\\Users\\Anjeli\\source\\repos\\LAB09\\LAB09\\Controllers\\EnrollmentsController.cs",
+              "RelativeDocumentMoniker": "LAB09\\Controllers\\EnrollmentsController.cs",
+              "ToolTip": "C:\\Users\\Anjeli\\source\\repos\\LAB09\\LAB09\\Controllers\\EnrollmentsController.cs",
+              "RelativeToolTip": "LAB09\\Controllers\\EnrollmentsController.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAiwLoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T00:11:11.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UniversityModel.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\Anjeli\\source\\repos\\LAB09\\LAB09\\Models\\UniversityModel.edmx",
+              "RelativeDocumentMoniker": "LAB09\\Models\\UniversityModel.edmx",
+              "ToolTip": "C:\\Users\\Anjeli\\source\\repos\\LAB09\\LAB09\\Models\\UniversityModel.edmx [Diagram1]",
+              "RelativeToolTip": "LAB09\\Models\\UniversityModel.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-05-28T23:58:14.634Z",
+              "EditorCaption": " [Diagram1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CoursesController.cs",
+              "DocumentMoniker": "C:\\Users\\Anjeli\\source\\repos\\LAB09\\LAB09\\Controllers\\CoursesController.cs",
+              "RelativeDocumentMoniker": "LAB09\\Controllers\\CoursesController.cs",
+              "ToolTip": "C:\\Users\\Anjeli\\source\\repos\\LAB09\\LAB09\\Controllers\\CoursesController.cs",
+              "RelativeToolTip": "LAB09\\Controllers\\CoursesController.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAA9wJoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T00:04:35.185Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "C:\\Users\\Anjeli\\source\\repos\\LAB09\\LAB09\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "LAB09\\Controllers\\StudentsController.cs",
+              "ToolTip": "C:\\Users\\Anjeli\\source\\repos\\LAB09\\LAB09\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "LAB09\\Controllers\\StudentsController.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAA9wJcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T00:08:46.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\Anjeli\\source\\repos\\LAB09\\LAB09\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "LAB09\\Models\\Course.cs",
+              "ToolTip": "C:\\Users\\Anjeli\\source\\repos\\LAB09\\LAB09\\Models\\Course.cs",
+              "RelativeToolTip": "LAB09\\Models\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T00:35:29.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UniversityModel.Context.tt",
+              "DocumentMoniker": "C:\\Users\\Anjeli\\source\\repos\\LAB09\\LAB09\\Models\\UniversityModel.Context.tt",
+              "RelativeDocumentMoniker": "LAB09\\Models\\UniversityModel.Context.tt",
+              "ToolTip": "C:\\Users\\Anjeli\\source\\repos\\LAB09\\LAB09\\Models\\UniversityModel.Context.tt",
+              "RelativeToolTip": "LAB09\\Models\\UniversityModel.Context.tt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-05-29T00:49:24.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UniversityModel.edmx.diagram",
+              "DocumentMoniker": "C:\\Users\\Anjeli\\source\\repos\\LAB09\\LAB09\\Models\\UniversityModel.edmx.diagram",
+              "RelativeDocumentMoniker": "LAB09\\Models\\UniversityModel.edmx.diagram",
+              "ToolTip": "C:\\Users\\Anjeli\\source\\repos\\LAB09\\LAB09\\Models\\UniversityModel.edmx.diagram",
+              "RelativeToolTip": "LAB09\\Models\\UniversityModel.edmx.diagram",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-05-29T00:47:33.256Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UniversityModel.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Anjeli\\source\\repos\\LAB09\\LAB09\\Models\\UniversityModel.Designer.cs",
+              "RelativeDocumentMoniker": "LAB09\\Models\\UniversityModel.Designer.cs",
+              "ToolTip": "C:\\Users\\Anjeli\\source\\repos\\LAB09\\LAB09\\Models\\UniversityModel.Designer.cs",
+              "RelativeToolTip": "LAB09\\Models\\UniversityModel.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T00:54:28.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Enrollment.cs",
+              "DocumentMoniker": "C:\\Users\\Anjeli\\source\\repos\\LAB09\\LAB09\\Models\\Enrollment.cs",
+              "RelativeDocumentMoniker": "LAB09\\Models\\Enrollment.cs",
+              "ToolTip": "C:\\Users\\Anjeli\\source\\repos\\LAB09\\LAB09\\Models\\Enrollment.cs",
+              "RelativeToolTip": "LAB09\\Models\\Enrollment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T00:27:01.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Anjeli\\source\\repos\\LAB09\\LAB09\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "LAB09\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\Anjeli\\source\\repos\\LAB09\\LAB09\\Models\\Student.cs",
+              "RelativeToolTip": "LAB09\\Models\\Student.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-29T00:27:36.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Anjeli\\source\\repos\\LAB09\\LAB09\\Views\\Students\\Delete.cshtml",
+              "RelativeDocumentMoniker": "LAB09\\Views\\Students\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Anjeli\\source\\repos\\LAB09\\LAB09\\Views\\Students\\Delete.cshtml",
+              "RelativeToolTip": "LAB09\\Views\\Students\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-29T00:23:07.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Anjeli\\source\\repos\\LAB09\\LAB09\\Views\\Students\\Index.cshtml",
+              "RelativeDocumentMoniker": "LAB09\\Views\\Students\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Anjeli\\source\\repos\\LAB09\\LAB09\\Views\\Students\\Index.cshtml",
+              "RelativeToolTip": "LAB09\\Views\\Students\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-29T00:23:30.029Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Anjeli\\source\\repos\\LAB09\\LAB09\\Views\\Students\\Edit.cshtml",
+              "RelativeDocumentMoniker": "LAB09\\Views\\Students\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Anjeli\\source\\repos\\LAB09\\LAB09\\Views\\Students\\Edit.cshtml",
+              "RelativeToolTip": "LAB09\\Views\\Students\\Edit.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-29T00:22:58.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Anjeli\\source\\repos\\LAB09\\LAB09\\Views\\Students\\Create.cshtml",
+              "RelativeDocumentMoniker": "LAB09\\Views\\Students\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Anjeli\\source\\repos\\LAB09\\LAB09\\Views\\Students\\Create.cshtml",
+              "RelativeToolTip": "LAB09\\Views\\Students\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-29T00:22:16.537Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
